@@ -1,0 +1,34 @@
+{
+  "name": "react-form-validator-saloni",
+  "version": "1.0.2",
+  "description": "A lightweight reusable React + TypeScript form validator component",
+  "main": "./dist/react-form-validator.umd.js",
+  "module": "./dist/react-form-validator.mjs",
+  "types": "./dist/types/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/react-form-validator.mjs",
+      "require": "./dist/react-form-validator.umd.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "validator",
+    "form",
+    "component"
+  ],
+  "author": "Saloni",
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=17",
+    "react-dom": ">=17"
+  }
+}

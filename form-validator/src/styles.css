@@ -1,0 +1,37 @@
+.rv-field { margin-bottom: 1rem; font-family: Arial, sans-serif; }
+.rv-label { display:block; margin-bottom:6px; font-weight:600; }
+.rv-input {
+  width: 100%;
+  border: 2px solid #c8e6c9;
+  outline: none;
+  transition: box-shadow 0.18s, transform 0.12s;
+  box-sizing: border-box;
+}
+.rv-input:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+/* Error micro animation */
+.rv-error { margin-top:8px; font-size:0.9rem; display:flex; align-items:center; gap:6px; animation: slideIn 200ms ease-in; }
+.rv-error-anim { display:inline-block; animation: shake 550ms ease-in-out; }
+
+/* Success */
+.rv-success { margin-top:8px; font-size:0.9rem; animation: fadeIn 140ms ease-in; }
+
+/* simple keyframes */
+@keyframes shake {
+  0%{ transform: rotate(0deg); }
+  25%{ transform: rotate(10deg); }
+  50%{ transform: rotate(-10deg); }
+  75%{ transform: rotate(6deg); }
+  100%{ transform: rotate(0deg); }
+}
+@keyframes slideIn {
+  from { transform: translateX(-10px); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
